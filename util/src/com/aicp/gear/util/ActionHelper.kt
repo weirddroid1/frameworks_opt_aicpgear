@@ -26,6 +26,7 @@ class ActionHelper {
 
         private const val SYSTEMUI_METADATA_NAME = "com.android.systemui"
 
+/*
         @JvmStatic
         fun getRecentAppSidebarConfig(context: Context): ArrayList<ActionConfig> {
             return ConfigSplitHelper.getActionConfigValues(
@@ -80,6 +81,7 @@ class ActionHelper {
                 config
             )
         }
+*/
 
         @JvmStatic
         fun getActionIconImage(
